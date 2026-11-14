@@ -123,7 +123,7 @@
   <body>
     <main>
       <h1>Privacy Policy for Dhuha</h1>
-      <p class="updated">Last updated: 8 November 2026</p>
+      <p class="updated">Last updated: 14 November 2026</p>
 
       <p class="lede">
         Dhuha is a prayer-time and calendar app for iPhone and Android. This
@@ -150,8 +150,10 @@
         </li>
       </ul>
       <p>
-        Uninstalling the app deletes all of it. There is no backup to a server,
-        because there is no server.
+        Uninstalling the app deletes all of it. Dhuha has no server and keeps
+        no copy of its own. If you back your phone up — to iCloud, for example
+        — the app's local data is included in that backup like any other app's,
+        under your own account and outside Dhuha's reach.
       </p>
 
       <h2>Your calendars</h2>
@@ -183,8 +185,19 @@
         If you allow it, Dhuha reads your location <strong>once</strong> to work
         out accurate prayer times for where you are, and stores the resulting
         coordinates and a city label on your device. It is not tracked in the
-        background, not shared, and not sent anywhere. You can skip this
-        entirely and type a city name instead.
+        background, and it is never sent to Dhuha's developer or to any server
+        Dhuha runs — there is none. You can skip this entirely and type a city
+        name instead.
+      </p>
+      <p>
+        To show a place name rather than bare coordinates, Dhuha asks your
+        phone's built-in geocoding service — Apple's on iPhone, Google's on
+        Android — to name the city for a detected location, and to find the
+        coordinates of a city you type into the search box. Those lookups go
+        from your phone to that service under its own privacy policy; Dhuha's
+        developer never sees them. If you would rather avoid them, pick a city
+        from the suggestions that appear as you type, which come from a list
+        built into the app, and do not use "Use my location".
       </p>
       <p>
         Prayer times are calculated on your device from those coordinates. No
@@ -200,10 +213,15 @@
 
       <h2>Network requests</h2>
       <p>
-        Dhuha makes no network requests to read your data, and none at all in
-        normal use, with one exception:
+        Dhuha makes no network requests to read your data. In normal use it
+        makes none at all, with two exceptions:
       </p>
       <ul>
+        <li>
+          <strong>Naming a city.</strong> Described under "Your location"
+          above: handled by your phone's own geocoding service, only when you
+          detect your location or search for a city.
+        </li>
         <li>
           <strong>App updates.</strong> On launch, the app asks Expo's update
           service (<code>u.expo.dev</code>), operated by Expo (650 Industries,
@@ -220,7 +238,7 @@
         Expo's own privacy policy is at
         <a href="https://expo.dev/privacy">https://expo.dev/privacy</a>.
       </p>
-      <p>Other than that, the app functions fully offline.</p>
+      <p>Other than those two, the app functions fully offline.</p>
 
       <h2>What Dhuha does not do</h2>
       <ul>
